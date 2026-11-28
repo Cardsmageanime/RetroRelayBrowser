@@ -10,6 +10,23 @@
 - Gaming Edition Preview 2 and Preview 3 installations remained separately registered.
 - **Manual in-app GUI validation and public GitHub Releases upload are not yet confirmed.**
 
+## 0.3.2 Alpha — Official Watch & Shop Visual Gallery Repair (November 28, 2026)
+
+User feedback: Spring 2027 anime poster images and upcoming title information are now visible; however the Watch, Figures, Clothing and DVD/Blu-ray tabs remained text-only or apparently blank. **This is a 0.3 repair, not the 0.4 milestone.**
+
+A new source ZIP `RetroRelayAnimeBrowser_0_3_2_Provider_Galleries.zip` is supplied in the development conversation. Its changes:
+
+- Separate card galleries for **Watch legally**, **Figures & Japan imports**, **Clothing & merchandise**, and **DVD / Blu-ray / 4K**.
+- Best-effort preview images from each listed official website's publicly advertised metadata (`og:image`), falling back to its official favicon or a nonblank branded placeholder.
+- Separate actionable cards that open the official provider website, not duplicates of the seasonal anime gallery.
+- HTTPS same-provider-host checks and bounded downloads; no automatic scraping of product galleries or third-party CDNs.
+- Spring 2027 seasonal posters, release metadata, AniList/Jikan fallback, search and bookmarks remain intact.
+- **24/24 local tests passed** and Python syntax validation passed.
+- **Windows image connectivity, GUI and installer are still unverified**. Do not claim every retailer product photo is available: per-product photo feeds require authorized integrations.
+
+Windows QA: extract ZIP to `C:\RRAnimeBrowser032`, run `Build_Anime_Alpha.ps1`, start `dist\RetroRelayAnimeBrowser.exe`, open Anime Calendar and inspect all four provider tabs. After GUI checks, run `Build_Anime_Installer.ps1` to create `RetroRelayAnimeBrowser-Setup-0.3.2-alpha.exe`, using the existing Anime 0.3 app identity (not the Gaming Edition AppId). Neither 0.3.2 source nor a public installer release has been uploaded to GitHub; this is milestone documentation only.
+
+---
 ## 0.3.1 Alpha — Catalog and Image Repair (November 28, 2026)
 
 The user reports that the 0.3 Windows application installs and opens, but shows **no anime artwork and no upcoming title/date listings**. Keep this under the 0.3 milestone, not 0.4.
