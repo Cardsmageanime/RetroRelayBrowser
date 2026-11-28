@@ -10,6 +10,24 @@
 - Gaming Edition Preview 2 and Preview 3 installations remained separately registered.
 - **Manual in-app GUI validation and public GitHub Releases upload are not yet confirmed.**
 
+## 0.3.1 Alpha — Catalog and Image Repair (November 28, 2026)
+
+The user reports that the 0.3 Windows application installs and opens, but shows **no anime artwork and no upcoming title/date listings**. Keep this under the 0.3 milestone, not 0.4.
+
+A complete 0.3.1 repair source ZIP was prepared in the development conversation. Changes:
+
+- Load Fall 2026 listings automatically when Anime Calendar opens; shortcut to Spring 2027.
+- Try the AniList GraphQL API first and Jikan's unofficial MyAnimeList-derived seasonal API as fallback if AniList fails or returns no titles.
+- Permit known AniList artwork CDN hosts plus Jikan-provided `cdn.myanimelist.net` image URLs.
+- Render release dates accurately, including year/month when available and explicit TBA for unknown date parts.
+- Expose source title counts and meaningful HTTP/network errors rather than a silent empty catalog.
+- Retain 12-at-a-time card loading, detail posters, separate Anime Edition profile and all Gaming Edition installations.
+- Versioned development installer `RetroRelayAnimeBrowser-Setup-0.3.1-alpha.exe` retains the 0.3 app identity for an in-place 0.3-only update.
+- **19/19 tests passed locally and Python modules compiled**; Windows runtime API/image behavior and packaged installer are not yet verified.
+
+**Testing:** Extract `RetroRelayAnimeBrowser_0_3_1_Catalog_Image_Repair.zip` to `C:\RRAnimeBrowser031`, run `Build_Anime_Alpha.ps1`, test the `dist\RetroRelayAnimeBrowser.exe` gallery and inspect source/error messages, then build `Build_Anime_Installer.ps1` after confirming GUI behavior. Jikan and AniList availability and image rights cannot be guaranteed; no artwork has been bundled. No public 0.3.1 release has been published.
+
+---
 ## 0.3 Alpha — Visual Anime Update integrated into development source
 
 - Seasonal AniList query now includes official catalog cover and banner metadata.
