@@ -1,6 +1,6 @@
 # Retro Relay Anime Browser — Anime Edition
 
-**Status (November 27, 2026): 0.1 Alpha source starter prepared; Windows EXE and installer still require build and GUI testing.** Gaming Edition remains unchanged.
+**Status (November 28, 2026): 0.2 Alpha source milestone prepared; Windows EXE and installer still require build and GUI testing.** Gaming Edition remains unchanged.
 
 This is a **separate anime-only QtWebEngine application** under the same repository, not another feature embedded in Gaming Edition.
 
@@ -13,6 +13,17 @@ This is a **separate anime-only QtWebEngine application** under the same reposit
 - No Twitch, Kick, indie-gaming dashboard, or gaming edition installation changes
 - Python syntax check passed; **5/5 alpha unit tests passed locally** (not a Windows GUI test)
 - Download the generated `RetroRelayAnimeBrowser_0_1_Alpha_Starter.zip` from the development conversation to build on Windows. The source is not yet published in this repo as runnable code.
+
+## 0.2 Alpha — current development milestone (November 28, 2026)
+
+A separate **0.2 Alpha development ZIP** has been prepared for Windows testing. It builds on the 0.1 anime-only application and adds:
+
+- User-selectable search provider (DuckDuckGo or Brave Search) saved in Anime Edition's own settings
+- Dedicated Inno Setup 7 installer script using a distinct Anime Edition AppId, x64 installation mode, independent shortcuts and uninstall entry
+- Build-time safeguard requiring developer confirmation that the standalone EXE was manually tested before compiling the installer
+- Nine passing local unit tests (five original + four new) and Python syntax validation
+
+**Verification status:** Windows EXE and installer have **not yet been built or manually tested in this milestone**. The package is not a public release; it has not been uploaded to GitHub Releases. The local development ZIP contains source, tests and build scripts, and should be extracted to `C:\RRAnimeBrowser02` to protect the 0.1 workspace. Run `Build_Anime_Alpha.ps1` in the new folder, test the EXE, then run `Build_Anime_Installer.ps1`. Preserve Gaming Edition and its installed profiles.
 
 ## Windows development procedure
 
