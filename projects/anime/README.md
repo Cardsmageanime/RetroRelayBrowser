@@ -1,5 +1,39 @@
 # Retro Relay Anime Browser — Anime Edition
 
+**Current development status (November 28, 2026):** 0.2 Alpha EXE and installer successfully built and registered on Windows 10; 0.3 Alpha visual gallery source ZIP prepared for testing. The Anime browser is separate from Gaming Edition in the same GitHub repository.
+
+## 0.2 Alpha — Windows installation confirmed
+
+- Windows automated tests: **9/9 passed**.
+- PyInstaller compiled RetroRelayAnimeBrowser.exe and Inno Setup compiled RetroRelayAnimeBrowser-Setup-0.2.0-alpha.exe.
+- Windows registered Retro Relay Anime Browser 0.2 Alpha (0.2.0-alpha) in C:\Program Files\Retro Relay Anime Browser\.
+- Gaming Edition Preview 2 and Preview 3 installations remained separately registered.
+- **Manual in-app GUI validation and public GitHub Releases upload are not yet confirmed.**
+
+## 0.3 Alpha — Visual Anime Update integrated into development source
+
+- Seasonal AniList query now includes official catalog cover and banner metadata.
+- Visual 3-column poster gallery; cards display artwork/title/release/format.
+- Larger selected-poster detail view, description, AniList details link.
+- Batch loading (12 cards per step); async image requests and bounded 60 MiB cache.
+- Restricts artwork requests to known AniList CDN HTTPS hosts, limits decoded image payload and provides missing-image placeholders.
+- Existing anime-only browser functions and bookmark/search settings retained.
+- **14/14 development unit tests pass**, Python syntax validation passes.
+- Windows build and manual GUI tests are **still pending for 0.3**. Source ZIP: RetroRelayAnimeBrowser_0_3_Visual_Update.zip supplied in the development conversation; no GitHub binary release is claimed.
+
+### Test 0.3 on Windows
+
+1. Extract the new ZIP to C:\RRAnimeBrowser03.
+2. Run Build_Anime_Alpha.ps1 in that directory with PowerShell.
+3. Start dist\RetroRelayAnimeBrowser.exe and check image gallery, link handling, provider settings and independence from Gaming Edition.
+4. After manual testing, run Build_Anime_Installer.ps1; the installer is version 0.3.0-alpha with a new side-by-side development installation identity.
+
+Close 0.2 Alpha before launching 0.3, since the two Anime alpha builds share an Anime-specific settings/profile namespace. The Gaming browser uses a separate profile.
+
+---
+
+## Earlier planning notes
+
 **Status (November 28, 2026): 0.2 Alpha source milestone prepared; Windows EXE and installer still require build and GUI testing.** Gaming Edition remains unchanged.
 
 This is a **separate anime-only QtWebEngine application** under the same repository, not another feature embedded in Gaming Edition.
