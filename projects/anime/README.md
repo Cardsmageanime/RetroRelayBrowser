@@ -10,6 +10,23 @@
 - Gaming Edition Preview 2 and Preview 3 installations remained separately registered.
 - **Manual in-app GUI validation and public GitHub Releases upload are not yet confirmed.**
 
+## 0.3.3 Alpha — Company Icons in Home, Sidebar and Watch/Shop Cards (November 28, 2026)
+
+Development package: `RetroRelayAnimeBrowser_0_3_3_Company_Icons.zip` is available in the development conversation (not uploaded as repo source or a release).
+
+- **Homepage:** small company website icons immediately next to the brand names. All listed stores and streaming providers have an icon position, with readable initials badge as fallback.
+- **Sidebar:** expanded from a short provider list to all 13 Watch/Shop destinations, plus Anime Calendar. Official-domain favicon requests update the icons when available; initials remain when blocked.
+- **Watch/Shop cards:** an icon next to each company name, separate from the larger preview image.
+- Keeps the existing Spring 2027 anime posters, 0.3.1 metadata fallback, and 0.3.2 provider cards.
+- Icon downloads limited to the provider's own HTTPS host; no third-party logo proxy or claim of licensing/affiliation. Not every site exposes a working favicon.
+- **28/28 local unit tests passed**, and Python syntax compilation passed. **Windows GUI and installer validation pending.**
+
+### Windows validation
+
+Extract the downloadable ZIP to `C:\RRAnimeBrowser033`; run `Build_Anime_Alpha.ps1`; then launch `dist\RetroRelayAnimeBrowser.exe` to verify logo rendering beside all names, Sidebar and Watch/Shop cards. The 0.3.3 Inno Setup script outputs `RetroRelayAnimeBrowser-Setup-0.3.3-alpha.exe` and retains the separate VisualAlpha03 app identity for update-in-place of that branch. Do not install until the EXE passes UI checks. No public 0.3.3 release has been published.
+
+---
+
 ## 0.3.2 Alpha — Official Watch & Shop Visual Gallery Repair (November 28, 2026)
 
 User feedback: Spring 2027 anime poster images and upcoming title information are now visible; however the Watch, Figures, Clothing and DVD/Blu-ray tabs remained text-only or apparently blank. **This is a 0.3 repair, not the 0.4 milestone.**
