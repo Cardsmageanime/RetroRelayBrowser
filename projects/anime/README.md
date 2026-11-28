@@ -10,6 +10,19 @@
 - Gaming Edition Preview 2 and Preview 3 installations remained separately registered.
 - **Manual in-app GUI validation and public GitHub Releases upload are not yet confirmed.**
 
+## 0.3.4 Alpha — Visual image reliability repair (November 28, 2026)
+
+The 0.3.3 Windows application still displayed missing imagery for some official Watch/Shop providers. A 0.3.4 development source ZIP was prepared in the development conversation; **not yet Windows-tested or published in Releases**.
+
+- Provider metadata now accepts publicly hosted HTTPS image CDN assets advertised by the actual official site, rather than rejecting all images not on the store's own hostname. Private/local/IP hosts, unsafe URLs and redirects are blocked; image responses must have supported content types and stay within data-size limits.
+- Every Watch, Figures, Clothing and DVD/Blu-ray card has an immediately rendered **category-styled visual fallback** carrying the actual company name; it is not a made-up product photo.
+- If a main preview image fails, the app attempts an advertised official-site icon before falling back to favicon.ico.
+- Existing anime seasonal poster and date listings, sidebar/home company links, browser import and settings are retained.
+- **32/32 local pure-Python tests pass**, and Python syntax validation passed; real Windows image downloads, Qt GUI and installer remain to be tested.
+
+Windows setup: extract `RetroRelayAnimeBrowser_0_3_4_Visual_Repair.zip` into `C:\RRAnimeBrowser034` then run `Build_Anime_Alpha.ps1`, launch `dist\RetroRelayAnimeBrowser.exe`, verify all visual categories, and only then run `Build_Anime_Installer.ps1`. Installer filename: `RetroRelayAnimeBrowser-Setup-0.3.4-alpha.exe`. This stays on the Anime 0.3 install lineage and does not change Gaming Edition. No public release is claimed.
+
+---
 ## 0.3.3 Alpha — Company Icons in Home, Sidebar and Watch/Shop Cards (November 28, 2026)
 
 Development package: `RetroRelayAnimeBrowser_0_3_3_Company_Icons.zip` is available in the development conversation (not uploaded as repo source or a release).
